@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Sky-blue modern palette */
+  --background: 210 40% 98%;          /* #f0f7ff — fundo levemente azulado */
+  --foreground: 213 50% 12%;          /* #0e1f33 — texto escuro */
+
+  --card: 0 0% 100%;                  /* branco puro nos cards */
+  --card-foreground: 213 50% 12%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 213 50% 12%;
+
+  --primary: 199 89% 48%;             /* #0ea5e9 — sky-500 */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 204 94% 94%;           /* #e0f2fe — sky-100 */
+  --secondary-foreground: 201 90% 27%; /* #075985 — sky-900 */
+
+  --muted: 206 30% 95%;               /* #eef4f9 */
+  --muted-foreground: 210 25% 45%;    /* #5a7a96 */
+
+  --accent: 199 89% 92%;              /* #e0f2fe hover leve */
+  --accent-foreground: 201 90% 27%;
+
+  --destructive: 0 84% 60%;
+
+  --border: 206 40% 88%;              /* #cce0f0 */
+  --input: 206 40% 88%;
+  --ring: 199 89% 48%;
+
+  /* Sidebar — azul profundo estilo céu noturno */
+  --sidebar: 210 70% 14%;             /* #0c1e35 */
+  --sidebar-foreground: 204 50% 92%;  /* #daeaf6 */
+  --sidebar-primary: 199 89% 55%;     /* #22b8f0 */
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 208 60% 22%;      /* #1a3550 — hover item */
+  --sidebar-accent-foreground: 199 80% 85%;
+  --sidebar-border: 210 50% 20%;      /* #1c3048 */
+  --sidebar-ring: 199 89% 48%;
+}
+
+* {
+  border-color: hsl(var(--border));
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}

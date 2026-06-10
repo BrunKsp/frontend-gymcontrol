@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(yarn --version 2>&1)",
+      "Bash(cmd /c \"rd /s /q \\\\\"C:\\\\Users\\\\bbrun\\\\OneDrive\\\\Documentos\\\\Projetos\\\\frontend-gymcontrol\\\\node_modules\\\\\"\")",
+      "PowerShell(Stop-Process -Name \"node\" -ErrorAction SilentlyContinue)"
+    ]
+  }
+}
